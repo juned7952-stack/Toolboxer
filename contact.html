@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Toolboxer</title>
+    <meta name="description" content="Get in touch with the Toolboxer team for support, suggestions, or advertising inquiries.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specific styles for Contact Form */
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto 4rem;
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 16px;
+            border: 1px solid rgba(255,255,255,0.05);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-main);
+        }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            background: rgba(0,0,0,0.2);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: white;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+    <div class="logo">Toolboxer<span class="dot">.</span></div>
+    <ul class="nav-links">
+        <li><a href="index.html">Tools</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" style="color: white; font-weight: 600;">Contact</a></li>
+      </ul>
+     </nav>
+    
+
+    <header class="hero" style="padding: 3rem 1rem;">
+        <h1>Get in <span style="color:var(--primary)">Touch</span></h1>
+        <p>We'd love to hear from you. Fill out the form below.</p>
+    </header>
+
+    <section class="form-container">
+        <form action="mailto:drow3nd20@gmail.com" method="post" enctype="text/plain">
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="How can we help you?" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn-action">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Toolboxer</h4>
+                <p>Simplifying your digital tasks with fast and free online tools.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Toolboxer. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
